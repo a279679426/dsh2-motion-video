@@ -1,6 +1,8 @@
 # DSh2 Scene Rendering Lab
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/dsh2-motion-video.html)
+
+## How do I inspect a single frame of a Python animation before rendering the full scene?
 
 Separate timeline, character drawing and scene composition in Python so you can inspect the timing and layout of an individual shot.
 

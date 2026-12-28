@@ -1,6 +1,8 @@
 # DSh2 · 分镜渲染实验
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/dsh2-motion-video.html)
+
+## Python 动画怎么只检查某一秒的分镜构图？
 
 用 Python 把时间轴、角色绘制和场景合成分开，方便单独检查某个镜头的位置与切换时间。
 
