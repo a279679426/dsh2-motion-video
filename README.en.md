@@ -1,15 +1,28 @@
-# dsh2-motion-video
+# DSh2 Scene Rendering Lab
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Motion-video production scripts.**
+Separate timeline, character drawing and scene composition in Python so you can inspect the timing and layout of an individual shot.
 
-Review the Python rendering scripts and prepare your own local media inputs.
+```mermaid
+flowchart LR
+  A["Timestamp"] --> B["Shot and scene"] --> C["Character layers"] --> D["Composited frame"]
+```
 
-## Getting started
+## Quick start
 
-Read the source modules and provide the media assets they expect.
+Start with a syntax check. It requires no renderer dependencies or media.
 
-## Project entry point
+```sh
+python -m py_compile timeline.py shots.py scenes.py characters.py mvlib.py render.py
+```
 
-[mvlib.py](mvlib.py)
+Locate a time range in SHOTS in `timeline.py` and follow how `scenes.py` and `characters.py` draw into a 1280 × 720 coordinate space.
+
+## Usage notes
+
+Rendering also needs NumPy, Pillow, FFmpeg and local fonts. Inspect the font paths in `mvlib.py` and the parent output directory used by `render.py`.
+
+## Files and resources
+
+[timeline.py](timeline.py) · [scenes.py](scenes.py) · [characters.py](characters.py) · [mvlib.py](mvlib.py) · [render.py](render.py)
